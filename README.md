@@ -1,19 +1,228 @@
-# Builders Skill Sprint Challenges
+# 🚀 AWS Builders Skill Sprint – April 2026 Challenges
 
-Hands-on challenge repository for the **Builders Skill Sprint** sessions.
+## 👨‍💻 Submitted By
+**Prakash J**
 
-## Folder Structure
-- Month-wise folders at repository root (example: `February-2026`, `March-2026`).
-- Inside each month:
-  - `challenge/` for active hands-on challenge content.
-  - `solution/` for solution material to be published at challenge end.
+This repository contains my solutions for the **AWS Builders Skill Sprint – April 2026** challenges.
 
-## Current Challenge
-- **May 2026:** [Agentic SRE with AWS DevOps Agent](May-2026-DevOps-Month/README.md)
+Although the workshop introduced the concepts, I further explored the documentation, experimented with different approaches, and completed the challenges independently.
 
-This challenge is based on the AWS User Group Madurai session:
-**"[Builders Skill Sprint – Analytics Month](https://www.youtube.com/watch?v=9HN6oWJBHtc)"**.
+---
 
-## List of Challenges
-- [May 2026 / Agentic SRE with AWS DevOps Agent](May-2026-DevOps-Month/README.md)
-- [February 2026 / AWS Glue Incremental ETL with Job Bookmarks](February-2026/challenge/aws-glue-incremental-bookmarks/README.md)
+# 📌 Challenges Completed
+
+## ✅ Challenge 1 – Meet Your First Agent
+
+### Objective
+Create a basic AI agent using the Strands SDK.
+
+### What I Implemented
+- Created a simple conversational AI agent
+- Connected the agent with a local LLM (TinyLlama using Ollama)
+- Successfully executed prompts and received responses
+
+**Concepts Learned**
+- Strands Agent
+- Local LLM
+- Prompt execution
+
+---
+
+## ✅ Challenge 2 – Agent with Custom Tools
+
+### Objective
+Extend the AI agent with tools.
+
+### Tools Implemented
+- Calculator
+- Weather Tool
+- Age Calculator
+
+The agent automatically chooses the appropriate tool depending on the user's request.
+
+**Concepts Learned**
+- Tool Calling
+- Function Routing
+- Custom Tool Development
+
+---
+
+## ✅ Challenge 3 – Persistent Memory
+
+### Objective
+Give the AI agent memory.
+
+### My Implementation
+
+Instead of using AWS Bedrock Memory, I implemented local persistent memory using:
+
+- JSON File Storage
+- Python File Handling
+
+The agent stores user information and can recall it in future conversations.
+
+Example:
+
+User:
+> My name is Prakash
+
+Later:
+
+User:
+> What's my name?
+
+Agent:
+> Your name is Prakash.
+
+**Concepts Learned**
+
+- Persistent Storage
+- JSON Memory
+- Reading & Writing Files
+
+---
+
+## ✅ Challenge 4 – Full Agent
+
+### Objective
+Combine all previous concepts.
+
+### Features
+
+- AI Chat
+- Calculator
+- Weather Tool
+- Age Calculator
+- Persistent Memory
+- Streaming Responses
+
+The agent can answer questions while remembering previous user information.
+
+---
+
+## ✅ Challenge 5 – Innovative AI Agent
+
+### Objective
+Build a unique AI assistant.
+
+### My Idea
+
+I built a **Personal AI Memory Assistant**.
+
+### Features
+
+- Answers questions using TinyLlama
+- Automatically stores conversation history
+- Saves important user information
+- Recalls previous conversations
+- Maintains memory across sessions using JSON
+
+Example
+
+User:
+> My name is Prakash
+
+Later
+
+User:
+> Who am I?
+
+Agent:
+> You are Prakash.
+
+---
+
+# 🛠 Technologies Used
+
+- Python
+- Strands Agents SDK
+- Ollama
+- TinyLlama
+- JSON
+- VS Code
+- Git
+- GitHub
+
+---
+
+# 📂 Project Structure
+
+```
+April-2026
+│
+├── challenge-1-first-agent
+├── challenge-2-tools
+├── challenge-3-memory
+├── challenge-4-full-agent
+└── challenge-5-innovate-mcp-chatbot
+```
+
+---
+
+# ▶️ How to Run
+
+Clone the repository
+
+```bash
+git clone <repository-url>
+```
+
+Create virtual environment
+
+```bash
+python -m venv venv
+```
+
+Activate
+
+Windows
+
+```bash
+venv\Scripts\activate
+```
+
+Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+Run Ollama
+
+```bash
+ollama run tinyllama
+```
+
+Run any challenge
+
+```bash
+python starter.py
+```
+
+---
+
+# 📚 Skills Gained
+
+- AI Agents
+- Prompt Engineering
+- Tool Calling
+- Local LLM Integration
+- Persistent Memory
+- JSON Storage
+- Python Development
+- Git & GitHub
+
+---
+
+# 🚀 Future Improvements
+
+- FAISS Vector Memory
+- Multi-Agent Architecture
+- Voice Interaction
+- Web Interface
+- MCP Server Integration
+- Bedrock Integration
+
+---
+
+Thank you for reviewing my submission.
